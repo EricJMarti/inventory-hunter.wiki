@@ -56,8 +56,10 @@ By default, the `docker_run.bash` and `docker_run.ps1` scripts use the official 
 
 ```
 # Bash:
-$ ./docker_run.bash -i my-inventory-hunter ...
+$ ./docker_run.bash -z -i my-inventory-hunter ...
 
 # PowerShell:
 PS C:\dev\inventory-hunter> .\docker_run.ps1 -Image my-inventory-hunter ...
 ```
+
+These scripts add the `--rm` flag to the `docker run` command by default. This flag instructs Docker to clean up the container after it exits, which is convenient for most users of inventory-hunter. However, it does mean that if an exception is thrown, the traceback will be lost. You can instruct `docker_run.bash` to omit the `--rm` flag by adding the `-z` flag as shown above.
