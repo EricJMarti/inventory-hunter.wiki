@@ -50,6 +50,16 @@ $ docker build -t my-inventory-hunter .
 
 Note: The `docker build` command may take a while to complete. If you experience errors during the build, check to see if there is sufficient memory available on your build host.
 
+## Running unit tests
+
+Now that you have your own Docker image built, try running the unit test suite:
+
+```
+$ ./run_tests.bash -i my-inventory-hunter
+```
+
+The `run_tests.bash` script will start up a container and map the tests directory from your workspace into the container's root filesystem. This means that you do not need to rebuild the image every time you make edits to unit tests. 
+
 ## Running your own image
 
 By default, the `docker_run.bash` and `docker_run.ps1` scripts use the official image from [Docker Hub](https://hub.docker.com/r/ericjmarti/inventory-hunter). To start a container with your newly-built image, run:
