@@ -3,7 +3,7 @@ This page describes the nuances of scraping retailers that are explicitly suppor
 Contributions are welcome for improving documentation and adding support for new retailers!
 
 | Retailer           | CAPTCHA/Forbidden Detection  | Known Issues or Notes                    |
-| ------------------ | ---------------------------- | ---------------------------------------- |
+| ------------------ | :--------------------------: | ---------------------------------------- |
 | Adorama            | :white_check_mark:           |                                          |
 | Amazon             |                              |                                          |
 | Best Buy           |                              |                                          |
